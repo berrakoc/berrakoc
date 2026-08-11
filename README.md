@@ -8,16 +8,16 @@
 I'm a Computer Engineering student at Muğla Sıtkı Koçman University, always curious and motivated to keep learning.  
 GitHub is where I share my journey — from tutorials I follow, to assignments I complete at university, to personal and group projects I build along the way.  
 
-I enjoy exploring different areas of software development, from **Java** for backend systems, to **C** for algorithms and data structures, and **Python** for AI and computer vision work with **OpenCV, YOLO, and Detectron2**.  
+My main focus is **Python for computer vision, deep learning, and end-to-end AI systems** — building models with **PyTorch, OpenCV, YOLO, and Detectron2**, and shipping them into real, working services with **FastAPI and Docker**. On the backend side I also work with **Java (Spring Boot)**.  
 
-My current focus is on **Machine Learning, Deep Learning, Artificial Intelligence, and Computer Vision** — and I'm always looking for ways to turn what I learn into practical, working projects.  
+I'm most interested in **Computer Vision, Deep Learning, and AI engineering** — turning what I learn into practical, deployed projects rather than leaving them as notebooks.  
 
 
 
 
 ### 🧰 Tech Stack
-`Java (Spring Boot)` · `Python` · `C` · `PyTorch` · `OpenCV` · `YOLOv8` · `Detectron2` ·  
-`NumPy/Pandas` · `PyQt5` · `Streamlit` · `Git/GitHub` · `HTML/CSS` · `JavaScript` · `SQL`
+`Python` · `PyTorch` · `OpenCV` · `YOLOv8` · `Detectron2` · `U-Net` · `FastAPI` · `Docker` · `LLM APIs` ·  
+`NumPy/Pandas` · `Streamlit` · `PyQt5` · `SQL (SQLite/PostgreSQL)` · `Git/GitHub` · `Java (Spring Boot)` · `HTML/CSS` · `JavaScript`
 
 ### 📊 Most Used Languages
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs?username=berrakoc&show_icons=true&locale=en&layout=compact)
