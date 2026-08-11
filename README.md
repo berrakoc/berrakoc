@@ -1,5 +1,6 @@
+
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/1cdca5ce-3eaa-4c49-bd75-ad449bf42a74" width="400">
+  <img width="315" height="172" alt="attention is all you need" src="https://github.com/user-attachments/assets/178053ed-6deb-4e72-a9fc-0cd8dfe3efb9" />
 </p>
 
 
