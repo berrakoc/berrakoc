@@ -1,45 +1,78 @@
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/1cdca5ce-3eaa-4c49-bd75-ad449bf42a74" width="400">
-</p>
-
-
 <h1 align="center">Hi, I'm Berra 👋</h1>
 
-I'm a Computer Engineering student at Muğla Sıtkı Koçman University, always curious and motivated to keep learning.  
-GitHub is where I share my journey — from tutorials I follow, to assignments I complete at university, to personal and group projects I build along the way.  
+<p align="center">
+  <b>Computer Vision · Deep Learning · AI</b><br>
+  Final-year Computer Engineering student · Muğla Sıtkı Koçman University (2026)
+</p>
 
-I enjoy exploring different areas of software development, from **Java** for backend systems, to **C** for algorithms and data structures, and **Python** for AI and computer vision projects with **OpenCV, YOLO, and Detectron2**.  
+<p align="center">
+  <img src="https://img.shields.io/badge/Focus-Computer%20Vision-blue" alt="Computer Vision"/>
+  <img src="https://img.shields.io/badge/Focus-NLP-green" alt="NLP"/>
+  <img src="https://img.shields.io/badge/Focus-Information%20Retrieval-orange" alt="Information Retrieval"/>
+  <img src="https://img.shields.io/badge/Focus-Big%20Data-lightgrey" alt="Big Data"/>
+</p>
 
-My current interests are in **Machine Learning, Deep Learning, Artificial Intelligence, and Computer Vision**, and I'm always looking for ways to turn what I learn into practical, working projects.  
+---
 
+### 🧠 About Me
 
+I'm a final-year Computer Engineering student who enjoys building **end-to-end AI systems** — from research and modeling through to production. My interests sit at the intersection of **computer vision, deep learning, NLP, information retrieval, and big data**, and I care as much about *how* a model ships as *what* it predicts (guardrails, evaluation, reliability).
 
+- 🎯 Open to roles across **computer vision, deep learning, and AI/ML** more broadly
+- 🔬 Comfortable with ML/DL fundamentals; currently deepening my hands-on engineering skills
+- 📍 Based in Muğla, Turkey
 
-### 🔥 Featured Projects
-- **Document Scanner (PyQt5 + OpenCV + OCR)** — perspective fix, filters, multi-page PDF, clean UI.  
-  _Python · OpenCV · PyQt5 · OCR_
-- **ANPR — License Plate Detection & Reading** — YOLOv8 + OCR with tracking (SORT).  
-  _YOLOv8 · PyTorch · OCR_
-- **Brain MRI Tumor Detection** — Streamlit app using Detectron2 RetinaNet; togglable detections.  
-  _Detectron2 · Streamlit · Plotly_
-- **SayItBettr** — English pronunciation app (Spring backend + Python compare service).  
-  _Java (Spring) · Python · REST_
+---
 
-### 🧰 Tech Stack
-`Java (Spring Boot)` · `Python` · `C` · `PyTorch` · `OpenCV` · `YOLOv8` · `Detectron2` ·  
-`NumPy/Pandas` · `PyQt5` · `Streamlit` · `Git/GitHub` · `HTML/CSS` · `JavaScript` · `SQL`
+### 🛠️ Tech Stack
 
-### 📊 Most Used Languages
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs?username=berrakoc&show_icons=true&locale=en&layout=compact)
+**Languages**
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?logo=postgresql&logoColor=white)
 
+**Computer Vision & ML/DL**
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?logo=opencv&logoColor=white)
+![YOLO](https://img.shields.io/badge/YOLO-00FFFF?logo=yolo&logoColor=black)
+<!-- Add your DL framework badge here: PyTorch or TensorFlow -->
 
-### 🔥 LeetCode Stats
-[![LeetCode Stats](https://leetcard.jacoblin.cool/bellakoc?theme=dark&font=Source%20Sans%20Pro&ext=contest)](https://leetcode.com/bellakkoc/)
+**Data & Backend**
+![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 
+**Robotics**
+![ROS](https://img.shields.io/badge/ROS%202-22314E?logo=ros&logoColor=white)
+![Gazebo](https://img.shields.io/badge/Gazebo-FF7300?logo=gazebo&logoColor=white)
 
-### 📫 Contact
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-berrakoc-blue?logo=linkedin)](https://www.linkedin.com/in/berrakoc/)  
-[![Email](https://img.shields.io/badge/Email-kocberra03%40gmail.com-red?logo=gmail)](mailto:kocberra03@gmail.com)
+**Tools**
+![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)
 
+---
 
-<!-- Tip: replace links above with your real repo URLs and add a GIF/screenshot into assets/. -->
+### 🌱 Currently Learning
+
+- Deep learning fundamentals 
+- Machine Learning Specialization
+- AI-engineering practices: evaluation, guardrails, deployment
+
+---
+
+### 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=<berrakoc>&show_icons=true&theme=default" alt="GitHub Stats"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=<berrakoc>&layout=compact&theme=default" alt="Top Languages"/>
+</p>
+
+---
+
+### 📫 Connect
+
+<!-- Fill in whichever you want public -->
+- LinkedIn: [linkedin.com/in/<berrakoc>](https://www.linkedin.com/in/berrakoc/)
+- Email: `kocberra03@gmail.com`
