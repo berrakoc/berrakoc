@@ -21,7 +21,7 @@ I build perception and machine learning systems, and I care about measuring them
 ### 🚀 What I'm working on
 
 - **Store separation analysis** (TUSAŞ LIFT UP): estimating the 6-DoF pose of a released store from camera images, developed and validated on synthetic data.
-- **AI in Aviation** (TEKNOFEST, new project): computer vision on aerial imagery.
+- **AI in Aviation** (TEKNOFEST): computer vision on aerial imagery.
 - **Underwater rocket vehicle** (TEKNOFEST, Firuze team): sensor data analysis, anomaly detection, fault diagnosis, simulation and control.
 
 ### ⭐ Highlights
