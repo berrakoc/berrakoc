@@ -27,7 +27,7 @@ I build perception and machine learning systems, and I care about measuring them
 ### ⭐ Highlights
 
 **HAVELSAN SUİT · Autonomous precision landing on a moving platform** — *Finalist, top 20 of 275 teams*<br>
-Owned the camera side of a camera + UWB system: ChArUco calibration (intrinsic and extrinsic) and ArUco / PnP based 6-DoF pose estimation.
+ChArUco calibration (intrinsic and extrinsic) and ArUco / PnP based 6-DoF pose estimation.
 
 **AllerView · Medical image segmentation**<br>
 Benchmarked U-Net, Attention U-Net, U-Net++ and DeepLabv3+ under identical conditions. Found and fixed a data leakage that had inflated Dice by about 0.44.
